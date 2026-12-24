@@ -2,7 +2,7 @@
 
 An Excel project (Power Query, Power Pivot, DAX, Pivot Charts) that analyzes **720 appointments** across **6 clinics** and **18 doctors**, from **January to August 2026**.
 
-![Home](images/home.png)
+![Home](home.png)
 
 ## 1. Business Problem
 
@@ -42,6 +42,7 @@ erDiagram
     Dim_Clinic ||--o{ Fact_Appointment : "ID_Clinic"
     Dim_Insurance ||--o{ Fact_Appointment : "ID_Insurance"
 ```
+![Schema](StarSchema.png)
 
 ## 4. DAX
 
@@ -227,13 +228,13 @@ Each doctor has only 27 to 48 appointments, so these results are signals to foll
 The dashboard has a home page and three interactive pages.
 
 ### Overview (filter: clinic)
-![Overview](images/overview.png)
+![Overview](Overview.png)
 
 ### Doctors (filters: shift, month)
-![Doctors](images/doctors.png)
+![Doctors](Doctor.png)
 
 ### Clinics (filters: shift, month)
-![Clinics](images/clinics.png)
+![Clinics](Clinic.png)
 
 ## Tools
 
