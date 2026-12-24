@@ -237,9 +237,10 @@ The dashboard has a home page and three interactive pages.
 ![Clinics](Clinic.png)
 
 ## Tools
-
-Microsoft Excel: Power Query, Power Pivot, DAX, Pivot Tables, Pivot Charts and Slicers.
-
-## Author
-
-**Mariam Abdelaziz**
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-0F766E?style=for-the-badge)
+![Power Pivot](https://img.shields.io/badge/Power_Pivot-115E59?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)
+![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-14A396?style=for-the-badge)
+![Pivot Charts](https://img.shields.io/badge/Pivot_Charts-0E7490?style=for-the-badge)
+![Slicers](https://img.shields.io/badge/Slicers-E8A87C?style=for-the-badge)
